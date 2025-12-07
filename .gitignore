@@ -1,0 +1,30 @@
+# Environnements virtuels Python
+.venv/
+venv/
+ENV/
+env/
+traitement_image_env/
+tutorial_env/
+DIR/
+
+# Fichiers Python compilés
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Fichiers de modèles pré-entraînés (trop volumineux pour GitHub)
+pretrained_model/*.dat
+
+# Fichiers IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
